@@ -1,0 +1,26 @@
+{
+  "type": "fogcity:fog_city",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "fogcity:murino_district",
+      "features": true,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "height": 62
+        },
+        {
+          "block": "minecraft:blackstone",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

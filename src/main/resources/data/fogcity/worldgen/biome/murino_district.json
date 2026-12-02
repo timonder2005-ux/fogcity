@@ -1,0 +1,74 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.3,
+  "downfall": 1.0,
+  "effects": {
+    "fog_color": 8816272,
+    "sky_color": 7631998,
+    "water_color": 3817544,
+    "water_fog_color": 2106410,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "particle": {
+      "probability": 0.02,
+      "options": {
+        "type": "minecraft:underwater"
+      }
+    },
+    "additions_sound": {
+      "sound": "minecraft:block.pointed_dripstone.drip_water",
+      "tick_chance": 0.01
+    },
+    "music_volume": 0.0
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:zombie",
+        "weight": 40,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "minecraft:skeleton",
+        "weight": 30,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "minecraft:enderman",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "fogcity:murino_tower"
+    ],
+    []
+  ]
+}
